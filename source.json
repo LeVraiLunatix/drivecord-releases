@@ -19,6 +19,13 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.67",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/LeVraiLunatix/drivecord-releases/releases/download/v1.0.67/Drivecord.ipa",
+          "size": 1516132,
+          "localizedDescription": "Un accueil tout neuf, et Drivecord arrive sur Android\n\n- Écran d'accueil de l'app aux couleurs de KitCord : nouveau logo, titre et lumière douce.\n- Android : une première bêta est disponible sur la page des versions."
+        },
+        {
           "version": "1.0.66",
           "date": "2026-11-17",
           "downloadURL": "https://github.com/LeVraiLunatix/drivecord-releases/releases/download/v1.0.66/Drivecord.ipa",
