@@ -1,0 +1,7 @@
+{
+  "versionCode": 3,
+  "versionName": "1.0.0-beta.2",
+  "url": "https://github.com/LeVraiLunatix/drivecord-releases/releases/download/android-v1.0.0-beta.2/Drivecord.apk",
+  "sha256": "f1346ee496c7558963cfb9219fcf4e764ea7fbb3772f1bb7f0d6f4807da20635",
+  "notes": "Première bêta Android : audio en arrière-plan avec contrôles, écran allumé pendant la sauvegarde, mises à jour intégrées."
+}
