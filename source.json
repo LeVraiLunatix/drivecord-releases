@@ -19,6 +19,13 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.73",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/LeVraiLunatix/drivecord-releases/releases/download/v1.0.73/Drivecord.ipa",
+          "size": 5676702,
+          "localizedDescription": "Navigation iPhone et Liquid Glass\n\n- La barre d’onglets SwiftUI utilise le Liquid Glass interactif sur iOS 26 et indique l’onglet actif avec une transition.\n- Les en-têtes et le bandeau d’état défilent avec la page. Les barres et les contrôles restent dans les zones sûres en portrait comme en paysage.\n- La recherche s’ajuste à la place disponible au-dessus du clavier. Dans les aperçus, le fichier et ses commandes disposent chacun de leur espace."
+        },
+        {
           "version": "1.0.72",
           "date": "2026-12-28",
           "downloadURL": "https://github.com/LeVraiLunatix/drivecord-releases/releases/download/v1.0.72/Drivecord.ipa",
