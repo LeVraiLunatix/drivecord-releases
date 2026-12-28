@@ -19,6 +19,13 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.72",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/LeVraiLunatix/drivecord-releases/releases/download/v1.0.72/Drivecord.ipa",
+          "size": 5673735,
+          "localizedDescription": "Nouvelle interface Drivecord sur iPhone\n\n- Les fichiers défilent au-dessus d’une barre d’onglets SwiftUI qui garde sa propre place. Les menus de fichiers, de tri et de changement de drive s’ouvrent dans des feuilles natives. Liquid Glass est utilisé sur iOS 26.\n- « Mes fichiers » regroupe les dossiers, les fichiers et les filtres Tous, Récents et Favoris. Le menu Nouveau donne accès aux imports et à la création d’un dossier.\n- Classique, Cordon jour et Cordon nuit sont disponibles dans Réglages. Le logo dans Drivecord suit le thème, et tu peux aussi appliquer son icône à l’écran d’accueil."
+        },
+        {
           "version": "1.0.71",
           "date": "2026-12-28",
           "downloadURL": "https://github.com/LeVraiLunatix/drivecord-releases/releases/download/v1.0.71/Drivecord.ipa",
