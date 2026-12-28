@@ -19,6 +19,13 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.71",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/LeVraiLunatix/drivecord-releases/releases/download/v1.0.71/Drivecord.ipa",
+          "size": 1507082,
+          "localizedDescription": "App iPhone — retour après la connexion\n\n- La première connexion avec Cord, Google ou Discord revient dans Drivecord.\n- Après un code par e-mail ou une vérification en deux étapes, Drivecord retrouve l’écran que tu voulais ouvrir.\n- Le retour dans l’app est pris en charge même si iOS doit la relancer. Si la feuille de connexion ou la passkey échoue, tu peux réessayer."
+        },
+        {
           "version": "1.0.68",
           "date": "2026-12-23",
           "downloadURL": "https://github.com/LeVraiLunatix/drivecord-releases/releases/download/v1.0.68/Drivecord.ipa",
